@@ -18,12 +18,3 @@ Atualmente, o projeto é **estático**, utilizando apenas HTML e CSS, servindo c
 - HTML5
 - CSS3
 
-## 🚀 Próximos passos
-Nos próximos passos, o projeto será evoluído com:
-- JavaScript para tornar o conteúdo dinâmico
-- Consumo de API de clima
-- Atualização de dados em tempo real
-- Interações com o usuário
-
-## 📌 Status do projeto
-🔧 Em desenvolvimento
